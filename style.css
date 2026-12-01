@@ -32,28 +32,29 @@
 }
 /* Od projektu do realizacji */
 .process{padding-top:40px}
-.pairs{display:grid;gap:56px}
-.pair{display:grid;grid-template-columns:1fr minmax(0,320px) minmax(0,320px);gap:22px;align-items:end;padding-bottom:56px;border-bottom:1px solid var(--line)}
-.pair-copy{align-self:center;max-width:300px}
-.pair-copy h3{font:500 24px/1.25 Manrope,sans-serif;letter-spacing:-.6px;margin:0 0 12px}
-.pair-copy p{margin:0;color:#6c6b63;font-size:13px;line-height:1.85}
+.pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 28px}
+.pair{display:flex;flex-direction:column}
+.pair-images{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .pair figure{margin:0}
 .pair img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;background:#e4dfd5}
-.pair figcaption,.viz-photo span{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:10px}
-.viz-eyebrow{margin:95px 0 26px}
-.viz-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px 25px}
+.pair figcaption,.viz-photo span{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.pair-copy{padding-top:14px}
+.pair-copy h3{font:500 17px Manrope,sans-serif;margin:0 0 5px}
+.pair-copy p{margin:0;color:#6c6b63;font-size:12px;line-height:1.75}
+.viz-eyebrow{margin:90px 0 26px}
+.viz-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px 20px}
 .viz-card{margin:0}
 .viz-photo{position:relative;overflow:hidden;aspect-ratio:4/3;background:#e4dfd5}
 .viz-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
 .viz-card:hover img{transform:scale(1.035)}
-.viz-photo span{position:absolute;left:14px;bottom:14px;margin:0;background:var(--paper);color:var(--ink);padding:7px 11px}
-.viz-card figcaption{padding-top:13px}
-.viz-card h3{font:500 17px Manrope,sans-serif;margin:0 0 3px}
+.viz-photo span{position:absolute;left:10px;bottom:10px;margin:0;background:var(--paper);color:var(--ink);padding:5px 9px;font-size:8px}
+.viz-card figcaption{padding-top:11px}
+.viz-card h3{font:500 15px Manrope,sans-serif;margin:0 0 3px}
 .viz-card p{font-size:10px;color:var(--muted);margin:0;letter-spacing:.5px}
+@media(max-width:1100px){.pairs{grid-template-columns:1fr 1fr}.viz-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){
-.pair{grid-template-columns:1fr 1fr;gap:12px}
-.pair-copy{grid-column:span 2;max-width:none}
-.pair-copy h3{font-size:20px}
-.viz-eyebrow{margin-top:70px}
-.viz-grid{grid-template-columns:1fr;gap:28px}
+.pairs{grid-template-columns:1fr;gap:36px}
+.viz-eyebrow{margin-top:65px}
+.viz-grid{grid-template-columns:1fr 1fr;gap:24px 12px}
+.viz-card h3{font-size:13px}
 }
