@@ -4,6 +4,7 @@
 - `index.html` — treść strony
 - `style.css` — wygląd i układ responsywny
 - `script.js` — menu mobilne, filtrowanie galerii
+- `logo.png` — logo pracowni z przezroczystym tłem
 - `CNAME` — domena `pracownia-leszno.pl`
 
 ## Publikacja na GitHub Pages
@@ -19,8 +20,8 @@
 
 ## WAŻNE — przed publicznym uruchomieniem
 1. Wszystkie zdjęcia w tej wersji są demonstracyjne i pochodzą z Unsplash. Zastąp je zdjęciami własnych realizacji. Wyszukaj w `index.html` adresy `images.unsplash.com` i zamień je na ścieżki np. `images/kuchnia-01.jpg`.
-2. W sekcji kontaktu zamień `UZUPELNIJ-EMAIL` na prawdziwy adres e-mail i popraw widoczny tekst.
-3. Uzupełnij opis pracowni, zakres usług i ewentualny numer telefonu.
+2. Dane kontaktowe, zakres usług, opis pracowni i obszar działania zostały uzupełnione na podstawie informacji przekazanych przez właścicielkę.
+3. Przed publikacją sprawdź poprawność danych kontaktowych i linku do Instagrama.
 4. Sprawdź prawa do wszystkich zdjęć i zgodę klientów na publikację wnętrz.
 
 ## Domena
