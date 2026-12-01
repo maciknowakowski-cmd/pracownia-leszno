@@ -6,6 +6,43 @@
   <meta name="description" content="Projektujemy, wykonujemy i montujemy zabudowy meblowe na wymiar: kuchnie, szafy, garderoby i zabudowy łazienkowe. Leszno i cała Wielkopolska.">
   <meta name="theme-color" content="#f5f2ec">
   <title>Pracownia Leszno | Zabudowy meblowe na wymiar – Wielkopolska</title>
+  <link rel="canonical" href="https://pracownia-leszno.pl/">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="Pracownia Leszno">
+  <meta property="og:title" content="Pracownia Leszno | Zabudowy meblowe na wymiar">
+  <meta property="og:description" content="Kuchnie, szafy, garderoby i zabudowy łazienkowe na wymiar. Projekt, wykonanie i montaż – Leszno i cała Wielkopolska.">
+  <meta property="og:url" content="https://pracownia-leszno.pl/">
+  <meta property="og:image" content="https://pracownia-leszno.pl/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Pracownia Leszno",
+    "description": "Projektowanie, wykonanie i montaż zabudów meblowych na wymiar: kuchnie, szafy, garderoby, zabudowy łazienkowe.",
+    "url": "https://pracownia-leszno.pl/",
+    "logo": "https://pracownia-leszno.pl/logo.png",
+    "image": "https://pracownia-leszno.pl/images/og-image.jpg",
+    "telephone": "+48696475160",
+    "email": "pracownia.designs@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Leszno",
+      "addressRegion": "wielkopolskie",
+      "addressCountry": "PL"
+    },
+    "areaServed": { "@type": "AdministrativeArea", "name": "Wielkopolska" },
+    "sameAs": ["https://www.instagram.com/pracownia_projekty/"]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,11 +51,11 @@
 <body>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Pracownia Leszno – strona główna">
-      <img class="brand-logo" src="logo.png" alt="Logo Pracowni – p.">
+      <img class="brand-logo" src="logo.png" alt="" width="54" height="54">
       <span class="brand-name">PRACOWNIA <b>LESZNO</b><small>ZABUDOWY MEBLOWE</small></span>
     </a>
-    <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false">☰</button>
-    <nav class="nav">
+    <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="Menu główne">
       <a href="#realizacje">Realizacje</a>
       <a href="#oferta">Oferta</a>
       <a href="#pracownia">Pracownia</a>
@@ -39,7 +76,6 @@
         <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85" alt="Jasne, nowoczesne wnętrze z naturalnymi materiałami">
         <div class="image-note">FORMA · MATERIAŁ · FUNKCJA</div>
       </div>
-      <div class="hero-index">01 / 04</div>
     </section>
 
     <section class="intro section-wrap">
@@ -59,30 +95,30 @@
         <p class="section-aside">Każdy projekt to osobna historia,<br>materiały i potrzeby.</p>
       </div>
       <div class="filters" role="group" aria-label="Filtruj realizacje">
-        <button class="filter active" data-filter="all">Wszystkie</button>
-        <button class="filter" data-filter="kuchnie">Kuchnie</button>
-        <button class="filter" data-filter="zabudowy">Zabudowy</button>
-        <button class="filter" data-filter="wnetrza">Wnętrza</button>
+        <button class="filter active" data-filter="all" aria-pressed="true">Wszystkie</button>
+        <button class="filter" data-filter="kuchnie" aria-pressed="false">Kuchnie</button>
+        <button class="filter" data-filter="zabudowy" aria-pressed="false">Zabudowy</button>
+        <button class="filter" data-filter="wnetrza" aria-pressed="false">Wnętrza</button>
       </div>
       <div class="project-grid">
         <article class="project-card project-large" data-category="kuchnie">
-          <div class="project-photo"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85" alt="Przykładowa aranżacja nowoczesnego domu – zdjęcie demonstracyjne"></div>
-          <div class="project-meta"><div><h3>Kuchnia w naturalnym rytmie</h3><p>Kuchnie · Minimalizm</p></div><span>↗</span></div>
+          <div class="project-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85" alt="Przykładowa aranżacja nowoczesnego domu – zdjęcie demonstracyjne"></div>
+          <div class="project-meta"><div><h3>Kuchnia w naturalnym rytmie</h3><p>Kuchnie · Minimalizm</p></div></div>
         </article>
         <article class="project-card" data-category="zabudowy">
-          <div class="project-photo"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=85" alt="Przykładowe wnętrze z zabudową – zdjęcie demonstracyjne"></div>
-          <div class="project-meta"><div><h3>Spójna przestrzeń</h3><p>Zabudowy · Detal</p></div><span>↗</span></div>
+          <div class="project-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=85" alt="Przykładowe wnętrze z zabudową – zdjęcie demonstracyjne"></div>
+          <div class="project-meta"><div><h3>Spójna przestrzeń</h3><p>Zabudowy · Detal</p></div></div>
         </article>
         <article class="project-card" data-category="wnetrza">
-          <div class="project-photo"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="Przykładowa aranżacja salonu – zdjęcie demonstracyjne"></div>
-          <div class="project-meta"><div><h3>Dom pełen światła</h3><p>Wnętrza · Ciepłe materiały</p></div><span>↗</span></div>
+          <div class="project-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="Przykładowa aranżacja salonu – zdjęcie demonstracyjne"></div>
+          <div class="project-meta"><div><h3>Dom pełen światła</h3><p>Wnętrza · Ciepłe materiały</p></div></div>
         </article>
         <article class="project-card" data-category="zabudowy">
-          <div class="project-photo"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=85" alt="Przykładowa aranżacja wnętrza – zdjęcie demonstracyjne"></div>
-          <div class="project-meta"><div><h3>Przemyślany detal</h3><p>Zabudowy · Funkcjonalność</p></div><span>↗</span></div>
+          <div class="project-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=85" alt="Przykładowa aranżacja wnętrza – zdjęcie demonstracyjne"></div>
+          <div class="project-meta"><div><h3>Przemyślany detal</h3><p>Zabudowy · Funkcjonalność</p></div></div>
         </article>
       </div>
-      <p class="demo-warning">Zdjęcia w tej wersji są wyłącznie demonstracyjne. Przed uruchomieniem strony należy zastąpić je zdjęciami własnych realizacji.</p>
+      <!-- UWAGA: zdjęcia realizacji powyżej są demonstracyjne (Unsplash). Podmień je na własne, np. images/kuchnia-01.jpg. -->
     </section>
 
     <section class="offer" id="oferta">
@@ -101,7 +137,7 @@
     </section>
 
     <section class="studio section-wrap" id="pracownia">
-      <div class="studio-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Przykładowe spokojne, nowoczesne wnętrze"></div>
+      <div class="studio-image"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Przykładowe spokojne, nowoczesne wnętrze – zdjęcie demonstracyjne"></div>
       <div class="studio-copy">
         <p class="eyebrow">PRACOWNIA LESZNO</p>
         <h2>Dobry projekt<br>zaczyna się od<br><em>rozmowy.</em></h2>
@@ -114,7 +150,13 @@
 
     <section class="contact" id="kontakt">
       <div class="contact-inner">
-        <div><p class="eyebrow">MASZ POMYSŁ NA SWOJE WNĘTRZE?</p><h2>Porozmawiajmy<br><em>o projekcie.</em></h2></div>
+        <div>
+          <p class="eyebrow">MASZ POMYSŁ NA SWOJE WNĘTRZE?</p><h2>Porozmawiajmy<br><em>o projekcie.</em></h2>
+          <figure class="contact-figure">
+            <img src="images/projekt-kuchnia.jpg" alt="Projekt 3D kuchni na wymiar: zabudowa w kształcie litery L z wyspą, słupkami z piekarnikami i witryną" loading="lazy" width="1061" height="1136">
+            <figcaption>Z PROJEKTU · KUCHNIA NA WYMIAR</figcaption>
+          </figure>
+        </div>
         <div class="contact-details">
           <p>Masz pomysł na zabudowę meblową lub potrzebujesz inspiracji? Porozmawiajmy o Twoim wnętrzu. Chętnie pomożemy znaleźć rozwiązanie, które połączy estetykę z funkcjonalnością.</p>
           <div class="contact-links">
@@ -129,7 +171,7 @@
   </main>
 
   <footer class="footer">
-    <a class="brand brand-footer" href="#top"><img class="brand-logo" src="logo.png" alt="Logo Pracowni – p."><span class="brand-name">PRACOWNIA <b>LESZNO</b><small>ZABUDOWY MEBLOWE</small></span></a>
+    <a class="brand brand-footer" href="#top" aria-label="Pracownia Leszno – do góry strony"><img class="brand-logo" src="logo.png" alt="" width="42" height="42"><span class="brand-name">PRACOWNIA <b>LESZNO</b><small>ZABUDOWY MEBLOWE</small></span></a>
     <p>© <span id="year"></span> Pracownia Leszno. Wszelkie prawa zastrzeżone.</p>
     <a href="#top">Do góry ↑</a>
   </footer>
