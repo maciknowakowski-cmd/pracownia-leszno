@@ -22,7 +22,7 @@
 .project-photo img{position:absolute;inset:0}
 .project-large{grid-column:span 2}
 .project-large .project-photo{aspect-ratio:auto;flex:1;min-height:340px}
-.studio-image{height:auto;aspect-ratio:1.1}
+.studio-image{height:auto;aspect-ratio:4/5;max-height:640px;justify-self:center;width:100%;max-width:520px}
 @media(max-width:760px){
 .project-grid{grid-template-columns:1fr 1fr;gap:28px 12px}
 .project-large .project-photo{flex:none;aspect-ratio:16/10;min-height:0}
@@ -42,19 +42,20 @@
 .pair-copy h3{font:500 17px Manrope,sans-serif;margin:0 0 5px}
 .pair-copy p{margin:0;color:#6c6b63;font-size:12px;line-height:1.75}
 .viz-eyebrow{margin:90px 0 26px}
-.viz-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px 20px}
-.viz-card{margin:0}
-.viz-photo{position:relative;overflow:hidden;aspect-ratio:4/3;background:#e4dfd5}
+.viz-grid{display:flex;flex-wrap:wrap;gap:30px 16px;align-items:flex-start}
+.viz-card{margin:0;flex:var(--r) 1 calc(var(--r) * 100px);min-width:0}
+.viz-photo{position:relative;overflow:hidden;aspect-ratio:var(--r);background:#e4dfd5}
 .viz-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
 .viz-card:hover img{transform:scale(1.035)}
 .viz-photo span{position:absolute;left:10px;bottom:10px;margin:0;background:var(--paper);color:var(--ink);padding:5px 9px;font-size:8px}
 .viz-card figcaption{padding-top:11px}
 .viz-card h3{font:500 15px Manrope,sans-serif;margin:0 0 3px}
 .viz-card p{font-size:10px;color:var(--muted);margin:0;letter-spacing:.5px}
-@media(max-width:1100px){.pairs{grid-template-columns:1fr 1fr}.viz-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:1100px){.pairs{grid-template-columns:1fr 1fr}.viz-card{flex-basis:calc(var(--r) * 190px)}}
 @media(max-width:760px){
 .pairs{grid-template-columns:1fr;gap:36px}
 .viz-eyebrow{margin-top:65px}
-.viz-grid{grid-template-columns:1fr 1fr;gap:24px 12px}
+.viz-grid{gap:24px 10px}
+.viz-card{flex-basis:calc(var(--r) * 120px)}
 .viz-card h3{font-size:13px}
 }
