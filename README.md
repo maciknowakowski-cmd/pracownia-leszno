@@ -24,9 +24,17 @@ Statyczna strona hostowana na GitHub Pages pod adresem https://pracownia-leszno.
 5. Po propagacji DNS zaznacz **Enforce HTTPS**.
 
 ## Do zrobienia przed startem
-- [ ] **Podmień 5 zdjęć demonstracyjnych z Unsplash** na własne realizacje: wyszukaj w `index.html` `images.unsplash.com` i zamień na np. `images/kuchnia-01.jpg`. Zdjęcia zmniejsz do ok. 1600–2000 px szerokości (JPG, jakość ~80%).
-- [ ] Popraw tytuły i kategorie projektów (`data-category`: `kuchnie`, `zabudowy`, `wnetrza`).
-- [ ] Sprawdź zgodę klientów na publikację zdjęć wnętrz.
+- [x] Zdjęcia demonstracyjne zastąpione własnymi realizacjami (folder `images/`).
+- [ ] Sprawdź tytuły projektów i zgodę klientów na publikację zdjęć wnętrz.
+
+## Sekcja „Od projektu do realizacji” (#projekty)
+- Pary wizualizacja → realizacja: pliki `images/wiz-*.jpg` + `images/real-*.jpg` (800×1000 px, 4:5).
+- Siatka „Wybrane projekty”: same wizualizacje 4:3 (1200×900 px), z etykietą „Wizualizacja”.
+
+## Jak dodać nową realizację
+1. Zdjęcie przytnij do proporcji 4:5 (pionowe, ok. 900×1125 px) albo ~16:10 dla dużego kafla, JPG ~80%, i wrzuć do `images/`.
+2. W `index.html` skopiuj jeden blok `<article class="project-card" ...>` i podmień zdjęcie, opis `alt`, tytuł i kategorię.
+3. Kategorie filtrów (`data-category`): `kuchnie`, `przedpokoje`, `salony`. Klasa `project-large` = kafel na 2 kolumny.
 - [ ] Najlepiej podmień `images/projekt-kuchnia.jpg` na eksport prosto z SolidWorks (ostrzejszy niż zdjęcie ekranu).
 - [ ] Po zmianach zaktualizuj datę w `sitemap.xml`.
 - [ ] Po uruchomieniu dodaj stronę do Google Search Console i wizytówki Google (Profil Firmy).

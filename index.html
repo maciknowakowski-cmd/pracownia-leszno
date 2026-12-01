@@ -57,6 +57,7 @@
     <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false" aria-controls="nav">☰</button>
     <nav class="nav" id="nav" aria-label="Menu główne">
       <a href="#realizacje">Realizacje</a>
+      <a href="#projekty">Projekty</a>
       <a href="#oferta">Oferta</a>
       <a href="#pracownia">Pracownia</a>
       <a class="nav-contact" href="#kontakt">Porozmawiajmy <span>↗</span></a>
@@ -72,8 +73,7 @@
         <a class="text-link" href="#realizacje">Zobacz wybrane realizacje <span>↓</span></a>
       </div>
       <div class="hero-image">
-        <!-- Zdjęcie demonstracyjne. Przed publikacją podmień na fotografię własnej realizacji. -->
-        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85" alt="Jasne, nowoczesne wnętrze z naturalnymi materiałami">
+        <img src="images/hero-kuchnia-poddasze.jpg" alt="Niebieska kuchnia na poddaszu z frontami ryflowanymi, drewnianym blatem, zlewem ceramicznym i oknem dachowym" width="1400" height="1322" fetchpriority="high">
         <div class="image-note">FORMA · MATERIAŁ · FUNKCJA</div>
       </div>
     </section>
@@ -97,28 +97,70 @@
       <div class="filters" role="group" aria-label="Filtruj realizacje">
         <button class="filter active" data-filter="all" aria-pressed="true">Wszystkie</button>
         <button class="filter" data-filter="kuchnie" aria-pressed="false">Kuchnie</button>
-        <button class="filter" data-filter="zabudowy" aria-pressed="false">Zabudowy</button>
-        <button class="filter" data-filter="wnetrza" aria-pressed="false">Wnętrza</button>
+        <button class="filter" data-filter="przedpokoje" aria-pressed="false">Przedpokoje</button>
+        <button class="filter" data-filter="salony" aria-pressed="false">Salony i pokoje</button>
       </div>
       <div class="project-grid">
+        <article class="project-card project-large" data-category="salony">
+          <div class="project-photo"><img loading="lazy" src="images/salon-czern-czerwien.jpg" width="1600" height="970" alt="Czarna zabudowa RTV w salonie z podświetleniem LED na tle tapety w jodełkę i czerwonej ściany"></div>
+          <div class="project-meta"><div><h3>Salon w czerni i czerwieni</h3><p>Salony · Zabudowa RTV z lustrem</p></div></div>
+        </article>
+        <article class="project-card" data-category="kuchnie">
+          <div class="project-photo"><img loading="lazy" src="images/kuchnia-witryna.jpg" width="900" height="1125" alt="Kuchenna zabudowa do sufitu z wbudowanymi piekarnikami, otwartą wnęką i podświetlaną witryną w czarnych ramach"></div>
+          <div class="project-meta"><div><h3>Kuchnia z podświetlaną witryną</h3><p>Kuchnie · Zabudowa do sufitu</p></div></div>
+        </article>
+        <article class="project-card" data-category="przedpokoje">
+          <div class="project-photo"><img loading="lazy" src="images/przedpokoj-lustro.jpg" width="900" height="1125" alt="Przedpokój z szafą w kolorze taupe, wiszącą konsolą i półokrągłym lustrem na tle podświetlanych lameli"></div>
+          <div class="project-meta"><div><h3>Przedpokój z półokrągłym lustrem</h3><p>Przedpokoje · Lamele i LED</p></div></div>
+        </article>
+        <article class="project-card" data-category="salony">
+          <div class="project-photo"><img loading="lazy" src="images/pokoj-biurko.jpg" width="900" height="1125" alt="Pokój z białą szafą, podświetlanym regałem narożnym i biurkiem pod oknem"></div>
+          <div class="project-meta"><div><h3>Pokój z miejscem do nauki</h3><p>Pokoje · Szafa, regał, biurko</p></div></div>
+        </article>
+        <article class="project-card" data-category="kuchnie">
+          <div class="project-photo"><img loading="lazy" src="images/kuchnia-poddasze.jpg" width="900" height="1125" alt="Niebieska kuchnia w stylu rustykalnym z białą płytą gazową, ceramicznym zlewem i podświetleniem pod szafkami"></div>
+          <div class="project-meta"><div><h3>Kuchnia na poddaszu</h3><p>Kuchnie · Styl rustykalny</p></div></div>
+        </article>
+        <article class="project-card project-wide-mobile" data-category="przedpokoje">
+          <div class="project-photo"><img loading="lazy" src="images/przedpokoj-czern.jpg" width="900" height="1125" alt="Czarna zabudowa przedpokoju z lustrzanymi drzwiami w ramach, dębowymi szafkami górnymi i podświetlaną wnęką"></div>
+          <div class="project-meta"><div><h3>Przedpokój w czerni</h3><p>Przedpokoje · Lustra w ramach</p></div></div>
+        </article>
         <article class="project-card project-large" data-category="kuchnie">
-          <div class="project-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85" alt="Przykładowa aranżacja nowoczesnego domu – zdjęcie demonstracyjne"></div>
-          <div class="project-meta"><div><h3>Kuchnia w naturalnym rytmie</h3><p>Kuchnie · Minimalizm</p></div></div>
-        </article>
-        <article class="project-card" data-category="zabudowy">
-          <div class="project-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=85" alt="Przykładowe wnętrze z zabudową – zdjęcie demonstracyjne"></div>
-          <div class="project-meta"><div><h3>Spójna przestrzeń</h3><p>Zabudowy · Detal</p></div></div>
-        </article>
-        <article class="project-card" data-category="wnetrza">
-          <div class="project-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="Przykładowa aranżacja salonu – zdjęcie demonstracyjne"></div>
-          <div class="project-meta"><div><h3>Dom pełen światła</h3><p>Wnętrza · Ciepłe materiały</p></div></div>
-        </article>
-        <article class="project-card" data-category="zabudowy">
-          <div class="project-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=85" alt="Przykładowa aranżacja wnętrza – zdjęcie demonstracyjne"></div>
-          <div class="project-meta"><div><h3>Przemyślany detal</h3><p>Zabudowy · Funkcjonalność</p></div></div>
+          <div class="project-photo"><img loading="lazy" src="images/kuchnia-jasna.jpg" width="1200" height="727" alt="Jasna kuchnia z białymi frontami, oświetleniem LED pod szafkami, kamiennym backsplashem i drewnianym blatem"></div>
+          <div class="project-meta"><div><h3>Jasna kuchnia z podświetleniem</h3><p>Kuchnie · Drewno i jasne fronty</p></div></div>
         </article>
       </div>
-      <!-- UWAGA: zdjęcia realizacji powyżej są demonstracyjne (Unsplash). Podmień je na własne, np. images/kuchnia-01.jpg. -->
+    </section>
+
+    <section class="process section-wrap" id="projekty">
+      <div class="section-heading">
+        <div><p class="eyebrow">OD PROJEKTU DO REALIZACJI</p><h2>Najpierw <em>wizualizacja.</em></h2></div>
+        <p class="section-aside">Każdą zabudowę najpierw projektujemy w 3D,<br>żeby przed wykonaniem zobaczyć efekt we wnętrzu.</p>
+      </div>
+      <div class="pairs">
+        <article class="pair">
+          <div class="pair-copy"><h3>Salon w czerni i czerwieni</h3><p>Zabudowa RTV z lustrami w czarnych ramach, podświetleniem LED i tapetą w jodełkę.</p></div>
+          <figure><img loading="lazy" src="images/wiz-salon.jpg" width="800" height="1000" alt="Wizualizacja zabudowy RTV w salonie: czarne szafki, lustra w ramach, czerwona ściana"><figcaption>Wizualizacja</figcaption></figure>
+          <figure><img loading="lazy" src="images/real-salon.jpg" width="800" height="1000" alt="Gotowa zabudowa RTV w salonie: czarne szafki, lustra w ramach i podświetlenie LED"><figcaption>Realizacja</figcaption></figure>
+        </article>
+        <article class="pair">
+          <div class="pair-copy"><h3>Przedpokój w czerni</h3><p>Szafa z lustrzanymi drzwiami, dębowa zabudowa górna i podświetlana wnęka z siedziskiem.</p></div>
+          <figure><img loading="lazy" src="images/wiz-przedpokoj.jpg" width="800" height="1000" alt="Wizualizacja czarnej zabudowy przedpokoju z lustrem i podświetlaną wnęką"><figcaption>Wizualizacja</figcaption></figure>
+          <figure><img loading="lazy" src="images/real-przedpokoj.jpg" width="800" height="1000" alt="Gotowa czarna zabudowa przedpokoju z lustrzanymi drzwiami i podświetlaną wnęką"><figcaption>Realizacja</figcaption></figure>
+        </article>
+        <article class="pair">
+          <div class="pair-copy"><h3>Kuchnia z wyspą</h3><p>Jasne fronty do sufitu, wnęka na ekspres w drewnie i wyspa z blatem barowym.</p></div>
+          <figure><img loading="lazy" src="images/wiz-kuchnia.jpg" width="800" height="1000" alt="Wizualizacja jasnej kuchni z wyspą, słupkami z piekarnikiem i drewnianą wnęką"><figcaption>Wizualizacja</figcaption></figure>
+          <figure><img loading="lazy" src="images/real-kuchnia.jpg" width="800" height="1000" alt="Gotowa jasna kuchnia z wyspą, piekarnikami w zabudowie i drewnianą wnęką"><figcaption>Realizacja</figcaption></figure>
+        </article>
+      </div>
+      <p class="eyebrow viz-eyebrow">WYBRANE PROJEKTY</p>
+      <div class="viz-grid">
+        <figure class="viz-card"><div class="viz-photo"><img loading="lazy" src="images/wiz-pokoj-nauka.jpg" width="1200" height="900" alt="Wizualizacja pokoju z oliwkową szafą, otwartym regałem i podwójnym biurkiem wokół okna"><span>Wizualizacja</span></div><figcaption><h3>Pokój do nauki dla dwojga</h3><p>Szafa z regałem i biurko wokół okna</p></figcaption></figure>
+        <figure class="viz-card"><div class="viz-photo"><img loading="lazy" src="images/wiz-kuchnia-luk.jpg" width="1200" height="900" alt="Wizualizacja jasnej kuchni z drewnianym panelem nad blatem i ceglastym łukiem na ścianie"><span>Wizualizacja</span></div><figcaption><h3>Kuchnia w bieli i drewnie</h3><p>Panel z drewna, łuk w kolorze cegły</p></figcaption></figure>
+        <figure class="viz-card"><div class="viz-photo"><img loading="lazy" src="images/wiz-zabudowa-drewno.jpg" width="1200" height="900" alt="Wizualizacja drewnianej zabudowy kuchennej z piekarnikiem, wnęką na ekspres i szafą z lustrem"><span>Wizualizacja</span></div><figcaption><h3>Zabudowa w drewnie</h3><p>Słupki kuchenne i szafa z lustrem</p></figcaption></figure>
+        <figure class="viz-card"><div class="viz-photo"><img loading="lazy" src="images/wiz-kuchnia-grafit.jpg" width="1200" height="900" alt="Wizualizacja grafitowej kuchni otwartej na salon z okrągłym stołem"><span>Wizualizacja</span></div><figcaption><h3>Grafitowa kuchnia w salonie</h3><p>Kuchnia w kształcie litery L z jadalnią</p></figcaption></figure>
+      </div>
     </section>
 
     <section class="offer" id="oferta">
@@ -137,7 +179,7 @@
     </section>
 
     <section class="studio section-wrap" id="pracownia">
-      <div class="studio-image"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Przykładowe spokojne, nowoczesne wnętrze – zdjęcie demonstracyjne"></div>
+      <div class="studio-image"><img loading="lazy" src="images/detal-uchwyty.jpg" width="1100" height="1000" alt="Detal: ryflowane niebieskie fronty z porcelanowymi uchwytami obok białego piekarnika"></div>
       <div class="studio-copy">
         <p class="eyebrow">PRACOWNIA LESZNO</p>
         <h2>Dobry projekt<br>zaczyna się od<br><em>rozmowy.</em></h2>
