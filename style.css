@@ -16,15 +16,15 @@
 .contact-figure figcaption{margin-top:12px;font-size:9px;letter-spacing:2px;color:#aaa99f}
 @media(max-width:760px){.contact-figure{margin-top:26px}}
 /* Siatka realizacji – zdjęcia pionowe 4:5, duże kafle na 2 kolumny */
-.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:42px 22px}
-.project-card{display:flex;flex-direction:column}
-.project-photo{position:relative;overflow:hidden;background:#e4dfd5;aspect-ratio:4/5}
+.project-grid{display:flex;flex-wrap:wrap;gap:42px 22px;align-items:flex-start}
+.project-card{flex:var(--r,.8) 1 calc(var(--r,.8) * 27%);min-width:0}
+.project-photo{position:relative;overflow:hidden;background:#e4dfd5;aspect-ratio:var(--r,.8)}
 .project-photo img{position:absolute;inset:0}
 .project-large{grid-column:span 2}
 .project-large .project-photo{aspect-ratio:auto;flex:1;min-height:340px}
 .studio-image{height:auto;aspect-ratio:4/5;max-height:640px;justify-self:center;width:100%;max-width:520px}
 @media(max-width:760px){
-.project-grid{grid-template-columns:1fr 1fr;gap:28px 12px}
+.project-grid{gap:28px 12px}.project-card{flex-basis:calc(var(--r,.8) * 42%)}
 .project-large .project-photo{flex:none;aspect-ratio:16/10;min-height:0}
 .studio-image{height:auto}
 .project-wide-mobile{grid-column:span 2}
